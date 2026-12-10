@@ -6,3 +6,14 @@ def calculate_final_price(price, discount_percent):
         raise ValueError("Invalid discount percentage")
 
     return round(price - (price * discount_percent / 100), 2)
+
+
+def calculate_festive_discount(price):
+    if price >= 5000:
+        discount_percent = 20
+    elif price >= 2000:
+        discount_percent = 15
+    else:
+        discount_percent = 10
+
+    return calculate_final_price(price, discount_percent)
