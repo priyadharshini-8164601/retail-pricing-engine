@@ -4,7 +4,7 @@ from pricing import calculate_final_price, calculate_festive_discount
 
 class PricingTests(unittest.TestCase):
 
-    def test_ten_percent_discount(self):
+    def test_standard_ten_percent_discount(self):
         self.assertEqual(calculate_final_price(100, 10), 90.0)
 
     def test_zero_discount(self):
